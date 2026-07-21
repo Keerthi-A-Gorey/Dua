@@ -23,11 +23,8 @@ Dua is a full-stack health-tech application that helps users manage medications,
 
 ## Landing Page
 
-> **Screenshot Placeholder**
-
-```
+> 
 docs/screenshots/landing.png
-```
 
 ---
 
