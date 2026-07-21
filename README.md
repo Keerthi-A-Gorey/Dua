@@ -23,62 +23,41 @@ Dua is a full-stack health-tech application that helps users manage medications,
 
 ## Landing Page
 
-> 
-docs/screenshots/landing.png
+![Landing Page](docs/screenshots/landing.png)
 
 ---
 
 ## Login / Signup
 
-> **Screenshot Placeholder**
-
-```
-docs/screenshots/login.png
-```
+![Login / Signup](docs/screenshots/login.png)
 
 ---
 
 ## Dashboard
 
-> **Screenshot Placeholder**
-
-```
-docs/screenshots/dashboard.png
-```
+![Dashboard](docs/screenshots/dashboard.png)
 
 ---
 
 ## Medicines Management
 
-> **Screenshot Placeholder**
-
-```
-docs/screenshots/medicines.png
-```
+![Medicines Management](docs/screenshots/medicines.png)
 
 ---
 
 ## Analytics
 
-> **Screenshot Placeholder**
-
-```
-docs/screenshots/analytics.png
-```
+![Analytics](docs/screenshots/analytics.png)
 
 ---
 
 # System Architecture
 
-> **Architecture Diagram Placeholder**
-
-```
-docs/system-design/system-architecture.png
-```
+![System Architecture](docs/system-design/system-architecture.png)
 
 ## High-Level Flow
 
-```
+```text
                     React Frontend
                            │
                            │ REST API (JWT)
@@ -92,6 +71,7 @@ docs/system-design/system-architecture.png
         └──────────────────┼──────────────────┘
                            │
                     MongoDB Database
+
 ```
 
 ---
